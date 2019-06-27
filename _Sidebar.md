@@ -13,4 +13,5 @@
 - [Navbar](Navbar)
   - [Universal Navbar](UniversalNavbar)
 - [Footer](Footer)
-- [Footer](Footer)
+- [Javascript](Javascript)
+- [CSS/SASS](CSS)
