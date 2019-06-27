@@ -1,2 +1,16 @@
-- [Page Layouts](layouts)
-  - [Flow](flow)
+# Contents
+
+- [Getting started](GettingStarted)
+- [Layouts](layouts)
+  - [base](Base)
+  - [flow](Flow)
+  - [jumbotron](Jumbotron)
+  - [jumbotron-container](JumbotronContainer)
+  - [post](Post)
+  - [post-index](PostIndex)
+  - [error](Error)
+- [Includes](Includes)
+- [Navbar](Navbar)
+  - [Universal Navbar](UniversalNavbar)
+- [Footer](Footer)
+- [Footer](Footer)
