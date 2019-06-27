@@ -16,9 +16,7 @@ There are multiple row types that you can utilise when structuring your page.
 | custom_include_row | Allows you to specify a Jekyll include to be used as a row | 
 
 
-### Rows in depth
-
-#### main_content_row
+### main_content_row
 This row can be used to output the main content of your markdown file (the page content below the frontmatter ---). Your page content is added to a boostrap container.
 
 ```yaml
@@ -29,7 +27,7 @@ flow:
 The above yaml (frontmatter) will add your page content (page.content) to it's own bootstrap row inside of a bootstrap container.
 
 
-#### container_row
+### container_row
 
 This row type will output your sections inside of a bootstrap 3 container.
 
@@ -41,7 +39,7 @@ flow:
         ...
 ```
 
-#### full_width_row
+### full_width_row
 
 This row type will output your sections inside of a `container-fluid` bootstrap container.
 
@@ -51,7 +49,7 @@ flow:
       sections: 
         ...
 ```
-#### custom_include_row
+### custom_include_row
 
 This row type allows you to include your own custom section with ease. Your custom include is added to a bootstrap 3 `container-fluid` container
 ```yaml
@@ -73,16 +71,14 @@ Each row can contain multiple sections. These sections are described below.
 | block | Outputs a block row. Closest core bootstrap 3 element is a `panel`. Closest Bootstrap 4 element would be a `card` element |
 | buttons | Outputs the array of bootstrap 3 `buttons` provided. A custom `icon/title/url` can also be provided.  |
 | text | Outputs a text column for a block of text in a section. |
-| custom | Takes `include_name` which is the filename of a jekyll include | 
+| custom_include | Takes `source` which is the filename of a jekyll include. | 
 | slider | Outputs an owlCarousel based slider based on either a source _data file or an array of items in the slider. |
 | feature_block | Outputs a text/image or slider feature block. The image/slider is placed inside of a col-sm-7 bootstrap 3 column and can pe positioned either to the left or right using the push/pull utility classes.  |
 
 
-### Sections in-depth
-
 Each section is rendered inside it's own bootstrap col-xs-12 column (with the exception of the custom section as it depends on the content of your custom jekyll include). The order your sections are added to the row's **items"** array is the order they are displayed on your page. Below is a break down of each section type with an example of the frontmatter options you can utilise.
 
-#### title
+### title
 
 This section simplifies the addition of a title in your content row. Provide a size, text content and an optional css class (css classes are applied to the bootstrap column).
 
@@ -96,16 +92,125 @@ This section simplifies the addition of a title in your content row. Provide a s
     ...
 ```
 
-#### members
+### members
 
-#### block
+This section adds an inline image row. Usually good for displaying current clients/members or your organisation/service.
 
-#### buttons
+Below is an example of a members section.
 
-#### text
 
-#### custom
+| Settings | Example | Limitations |
+| -------- | ------- | ----------- |
+| style    | zoom grayscale | The `zoom` style adds a css transformation on hover adding a zoom effect. `grayscale` adds a grayscale filter and on hover the filter is removed.| 
+| item_width | 3 | This value is used to determine the `col-sm-` size. You can use any of the bootstrap defaults and `5ths` |
+| content | see below | Contains the content used to render the items (see below for an example) |
+| data_source | members-section-example | Takes the name of a Jekyll data file  and requires the same format as under content (shown below in example) | 
 
-#### slider
+```yaml
+    sections:
+        - format: members
+          # data_source: members-section-example
+          style: zoom # adds classes to your bootstrap column
+          item_width: 3 #bootstrap col-sm- value e.g 3, 4, 5ths etc
+          content: 
+              - name: Arm
+                image:
+                    path: https://connect.linaro.org/assets/images/sponsors/arm.jpg
+                    alt: Arm Logo
+                url: https://github.com/linaro-marketing/jumbo-jekyll-theme
+              - name: Packet
+                image:
+                    path: https://connect.linaro.org/assets/images/sponsors/packet.png
+                    alt: Packet Logo
+                url: https://github.com/linaro-marketing/jumbo-jekyll-theme
+              - name: Qualcomm Logo
+                image:
+                    path: https://connect.linaro.org/assets/images/sponsors/qualcomm.jpg
+                    alt: Qualcomm Logo Logo
+                url: https://github.com/linaro-marketing/jumbo-jekyll-theme
+              - name: Cannonical
+                image:
+                    path: https://connect.linaro.org/assets/images/sponsors/canonical.png
+                    alt: Cannonical Logo
+                url: https://github.com/linaro-marketing/jumbo-jekyll-theme
+```
 
-#### feature_block
+### block
+
+This section allows you to add content blocks to list out key features / items as you wish. You can specify a custom width for your blocks, background image, url and more. 
+
+```yaml 
+    sections:
+        - format: block
+            style: text-center text-white #specify custom css classes to use.
+            item_width: 3 #specify an item width
+            content: 
+                # Repeat this section for each of your blocks
+                # Title for your block element
+                - title: 
+                        # Size of your title
+                        size: h3
+                        # Text content for your title
+                        content: Members Section Example
+                    # Optional - Url used for anchor tag wrapping block.
+                    url: /about/
+                    # Optional - background image to be used for your block
+                    background_image: /assets/images/content/background-image1.jpg
+                    # Optional - text for your block element. 
+                    text:
+                        style: text-center # specificy a custom css class for your text
+                        # Text content can be markdown since the markdowify filter is applied.
+                        content: >
+                            See our photos from _Connect_.
+                    # Optional - add bootstrap buttons to your block.
+                    buttons:
+                        # Repeat this section for each of your buttons if you have more than one.
+                      - title: More Details # Required - button title (text) .
+                        url: /flow/ # Required - button url
+                        icon: fa fa-arrow-right # Optional - add an icon element to your button this is the css class used.
+                        # Optional - specifiy a class for your button. Defaults to btn-primary
+                        class: btn-secondary
+```
+
+### buttons
+
+This section adds a bootstrap column with the buttons you provide. Great channeling users to another page (call to action etc).
+
+```yaml
+    sections:
+        - format: buttons
+          style: text-center # specify custom css classes to use
+          content:
+              # Repeat this section for each of your buttons if you have more than one.
+              - title: More Details # Required - button title (text) .
+                url: /about/ # Required - button url
+                icon: fa fa-arrow-right # Optional - add an icon element to your button this is the css class used.
+                # Optional - specifiy a class for your button. Defaults to btn-primary
+                class: btn-danger
+```
+
+### text
+
+Adds the specified text to a bootstrap column. Your text content can use markdown formatting as the `markdownfiy` Jekyll filter applied to text content.
+
+```yaml
+    sections:
+        - format: text
+          style: text-center
+          content: >
+            **Lorem Ipsum** is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to make a type specimen book. It has survived not only five centuries, but also the leap into electronic typesetting, remaining essentially unchanged. It was popularised in the 1960s with the release of Letraset sheets containing Lorem Ipsum passages, and more recently with desktop publishing software like Aldus PageMaker including versions of Lorem Ipsum.
+```
+
+### custom_include
+
+This section adds your custom Jekyll include to a boostrap container.
+
+```yaml
+    sections:
+        - format: custom_include
+          source: custom_include.html
+```
+
+### slider
+
+### feature_block
