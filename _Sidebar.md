@@ -1,2 +1,2 @@
 - [Page Layouts](layouts)
-  - [Flow](layouts/flow)
+  - [Flow](flow)
