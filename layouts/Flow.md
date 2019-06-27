@@ -213,4 +213,46 @@ This section adds your custom Jekyll include to a boostrap container.
 
 ### slider
 
+This section allows you to easily add a slider (or carousel) to your page. The following settings can be used to add a new slider.
+
+```yaml
+    sections:
+        - format: slider
+          style: newSlider #optional css class to apply to the encapsulating bootstrap column
+          lightbox_enabled: true
+          seconds_per_slide: 5
+          nav: true
+          dots: false
+          xs_items: 1
+          sm_items: 3
+          md_items: 6
+          lg_items: 9
+          # Content for the slider
+          # Optional name of the data file to use for the slider source
+          # data_source: example-carousel-data-source
+          # A list of slider items
+          items:
+              # Image for the slider item
+            - image: /assets/images/content/background-image1.jpg
+              # Alt tag to use on the img element
+              alt: Background Image
+              # Title to use in conjunction with the slider item
+              # This will add a bootstrap tooltip to the slider item containing the specified title.
+              title: Background Image 1
+            - image: /assets/images/content/background-image2.png
+              alt: Background Image
+              title: Background Image 1
+            - image: /assets/images/content/background-image3.jpg
+              alt: Background Image
+              title: Background Image 1
+
+```
+
 ### feature_block
+
+The `feature_block` section adds unique content section divided into 7 (image or slider )/ 5 (text content) column widths. You can also toggle the position of the media (image/video) to alternate the position for repeated feature_blocks. See below for an example of a feature_block.
+
+```yaml
+
+
+```
