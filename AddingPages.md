@@ -19,7 +19,7 @@ Each row takes multiple items. An item can any of the following.
 #### Section Types
 
 | Section Type | Description | Example | 
-| ------------ | ----------- |
+| ------------ | ----------- |---------|
 | title | Outputs a title section. | |
 | members | Outputs a typical members section. | |  
 | block | Outputs a block row. Closest core bootstrap 3 element is a panel. Bootstrap 4 element would be a card.  | |  
