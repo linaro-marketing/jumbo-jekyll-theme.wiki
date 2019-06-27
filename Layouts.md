@@ -11,4 +11,4 @@ Jekyll layouts can be utlised to change the way a page looks. This theme provide
 | jumbotron-container | Same as the `jumbotron` layout but adds page content to a boostrap container | [See Documentation](JumbotronContainer) |
 | post | Adds a featured image header to your post with author details, date etc | [View Documentation](Post) |
 | post-index | Used in conjuction with a paginated post index. | [See Documentation](PostIndex) |
-| post-index | Used in conjuction with a paginated post index. | [See Documentation](PostIndex) |
+| error | Used for creating a custom error page | [See Documentation](Error) |
