@@ -3,6 +3,7 @@
 Adding a page to your static website couldn't be simpler with the help of the flow.html Jekyll layout that this theme provides. The layout allows you to choose from multiple content rows/sections built with
 bootstrap 3. Simplifying the process of building out static pages. This keeps content pages clean from HTML and also means pages are easily edited with a Jekyll CMS such as [CloudCannon](https://cloudcannon.com)
 
+See the demo page here: [http://jumbojekyll.co.uk/flow/](http://jumbojekyll.co.uk/flow/)
 
 ## Rows
 
