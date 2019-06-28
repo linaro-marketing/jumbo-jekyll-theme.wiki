@@ -102,11 +102,7 @@ Using this Jekyll include will allow your images to be lazy loaded and format th
 
 ### Adding code
 
-We are using the rouge syntax highlighter to highlight your glorious code. 
-
-```bash
-bundle exec jekyll serve --port 1337
-```
+We are using the rouge syntax highlighter to highlight your glorious code.
 
 See the full list of languages [here](https://github.com/jneen/rouge/wiki/List-of-supported-languages-and-lexers).
 
