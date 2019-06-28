@@ -211,6 +211,9 @@ Adds the specified text to a bootstrap column. Your text content can use markdow
 
 This section adds your custom Jekyll include to a boostrap container.
 
+![custom_include_section](https://user-images.githubusercontent.com/4564433/60332457-c6ba1380-998e-11e9-95cd-ea4a6921b492.png)
+
+
 ```yaml
     sections:
         - format: custom_include
@@ -220,6 +223,9 @@ This section adds your custom Jekyll include to a boostrap container.
 ### slider
 
 This section allows you to easily add a slider (or carousel) to your page. The following settings can be used to add a new slider.
+
+![slider_row](https://user-images.githubusercontent.com/4564433/60332447-c02b9c00-998e-11e9-809a-80424f823d56.png)
+
 
 ```yaml
     sections:
@@ -257,6 +263,10 @@ This section allows you to easily add a slider (or carousel) to your page. The f
 ### feature_block
 
 The `feature_block` section adds unique content section divided into 7 (image or slider )/ 5 (text content) column widths. You can also toggle the position of the media (image/video) to alternate the position for repeated feature_blocks. See below for an example of a feature_block.
+
+![feature_block_container](https://user-images.githubusercontent.com/4564433/60332425-b1dd8000-998e-11e9-9ee0-a7f57796a732.png)
+![feature_block_full_width](https://user-images.githubusercontent.com/4564433/60332426-b1dd8000-998e-11e9-8ebb-b00e597f4244.png)
+
 
 ```yaml
 
