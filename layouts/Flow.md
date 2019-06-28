@@ -106,6 +106,8 @@ Below is an example of a members section.
 | content | see below | Contains the content used to render the items (see below for an example) |
 | data_source | members-section-example | Takes the name of a Jekyll data file  and requires the same format as under content (shown below in example) | 
 
+![members_Section](https://user-images.githubusercontent.com/4564433/60330874-4e058800-998b-11e9-90e5-daee449a2da8.png)
+
 ```yaml
     sections:
         - format: members
