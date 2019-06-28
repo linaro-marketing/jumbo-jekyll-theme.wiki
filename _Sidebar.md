@@ -1,5 +1,3 @@
-# Table of Contents
-
 - [Getting started](GettingStarted)
 - [Adding a post](AddingPosts)
   - [Adding Authors](AddingAuthors)
