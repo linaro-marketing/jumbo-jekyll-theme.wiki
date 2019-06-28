@@ -141,6 +141,10 @@ Below is an example of a members section.
 
 This section allows you to add content blocks to list out key features / items as you wish. You can specify a custom width for your blocks, background image, url and more. 
 
+![full_width_block_row](https://user-images.githubusercontent.com/4564433/60331519-c15bc980-998c-11e9-881b-5d646696ed86.png)
+![block-row](https://user-images.githubusercontent.com/4564433/60331521-c15bc980-998c-11e9-8c32-2c4b9286abc1.png)
+
+
 ```yaml 
     sections:
         - format: block
