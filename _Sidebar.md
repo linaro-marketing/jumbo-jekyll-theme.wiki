@@ -1,4 +1,4 @@
-# Contents
+# Table of Contents
 
 - [Getting started](GettingStarted)
 - [Adding a post](AddingPosts)
@@ -7,6 +7,7 @@
 - [Navbar](Navbar)
   - [Universal Navbar](UniversalNavbar)
 - [Footer](Footer)
+- [Building the site](Building)
 - Technical Guides
   - [Layouts](layouts)
     - [base](Base)
@@ -19,3 +20,4 @@
   - [Includes](Includes)
   - [Javascript](Javascript)
   - [CSS/SASS](CSS)
+- [DEMO!](http://jumbojekyll.co.uk)
