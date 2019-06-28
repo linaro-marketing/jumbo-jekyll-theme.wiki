@@ -18,4 +18,4 @@
   - [Includes](Includes)
   - [Javascript](Javascript)
   - [CSS/SASS](CSS)
-- [DEMO!](http://jumbojekyll.co.uk)
+- <a href="http://jumbojekyll.co.uk" target="_blank">DEMO!</a>
