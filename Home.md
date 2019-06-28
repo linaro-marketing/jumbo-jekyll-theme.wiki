@@ -2,6 +2,8 @@
 
 This is an open source Jekyll theme built for use on the Linaro Jekyll static websites. This project aims to unify the styles and components of Linaro static websites and make it easier to replicate and deploy a new static site.
 
+Official demo: [http://jumbojekyll.co.uk/](http://jumbojekyll.co.uk/)
+
 ## Examples
 
 * [96Boards.org](https://www.96boards.org)
