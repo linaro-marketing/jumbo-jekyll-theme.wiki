@@ -7,7 +7,7 @@
 - [Navbar](Navbar)
   - [Universal Navbar](UniversalNavbar)
 - [Footer](Footer)
-- [Techical Guides]
+- Technical Guides
   - [Layouts](layouts)
     - [base](Base)
     - [flow](Flow)
