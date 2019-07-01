@@ -1,10 +1,12 @@
 # Jumbo Jekyll Theme
 
-This is an open source Jekyll theme built for use on the Linaro Jekyll static websites. This project aims to unify the styles and components of Linaro static websites and make it easier to replicate and deploy a new static site.
+This is an open source Jekyll theme built for use on the Linaro Jekyll static websites. This project aims to unify the styles and components of Linaro static websites and make it easier to replicate and deploy a new static site.#
 
-Official demo: [http://jumbojekyll.co.uk/](http://jumbojekyll.co.uk/)
+## Demo Sites
 
-## Examples
+Official Theme Demo: [http://jumbojekyll.co.uk/](http://jumbojekyll.co.uk/)
+
+__Websites using the theme__:
 
 * [96Boards.org](https://www.96boards.org)
 * [Linaro.org](https://www.linaro.org)
@@ -13,32 +15,28 @@ Official demo: [http://jumbojekyll.co.uk/](http://jumbojekyll.co.uk/)
 * [TrustedFirmware.org](https://www.trustedfirmware.org/)
 * [Connect.linaro.org](https://connect.linaro.org)
 
-
-## Contents
-- [Contributions](#contributions)
-- [Theme Overview & Features](#overview)
-- [Adding Content](#adding-content)
-    - [Adding Pages](#adding-pages)
-    - [Adding Posts](#adding-posts)
-- [Adding Redirects](#adding-redirects)
-- [Building the static site locally](#building-your-static-site)
-
-### Features
+## Features
 
 A few of the main features that this theme offers:
 
-* Lazy loaded content using the lazysizes.js library
-* Jumbotron Header include with options for a video background, lazy loaded background carousel, background image or breadcrumb header.
-* JQuery Double Scroll tables using the doubleScroll css class
-* Sticky Tab bar include
-* Setup the navigation bar using _data/nav.yml with option for active classes to be set
-* Setup the footer using _data/footer.yml
-* Custom universal navbar toggle - useful for sites that share the same parent company.
-* Jekyll Assets - providiing minified Javascript/CSS packages.
-* Jekyll-responsive-image plugin for generating resized images upon site build.
-* Jekyll-data to override the settings added in this theme.
-* Flow Layout - specific sections of a page in front matter based on predefined row styles
-
+* __Lazy loading__ of images using the [lazysizes.js/ls.unveilhook.js](https://github.com/aFarkas/lazysizes) libraries
+* Diverse page header options including options for a _video_ background, lazy loaded _background image carousel_, _responsive background image_ or _breadcrumb_ header
+* JQuery [Double Scroll](https://github.com/avianey/jqDoubleScroll) tables using the doubleScroll css class
+* sticky-tab-bar Jekyll include (affixed on scroll)
+* _Nav.yml_ data file for navigation bar setup
+* _footer.yml_ data file for page footer setup
+* Optional _"Edit me on GitHub"_ buttons (useful for OSS projects)
+* _Universal Navbar_ (useful feature for a group of related websites)
+* _jekyll-assets_ currently used for the concatenation/minfication of javascript pacakges (soon to be using a gulpfile)
+* _jekyll-responsive-image_ plugin for generating resized images upon site build (soon to be using _jekyll-picture-tag_ plugin for webp support)
+* _jekyll-data_ to override the settings/configuration defaults added to the theme.
+* _flow_ layout - the simplest way to create responsive and awesome static website pages without knowing any code (works well with a Jekyll CMS such as [CloudCannon](https://cloudcannon.com))
+* SASS support from the [built-in sass](https://jekyllrb.com/docs/assets/) support from Jekyll
+* Open links to an external website in a new tab (javascript snippet)
+* Open links to an external website in a new tab (javascript snippet)
+* _Copy to clipboard_ javascript snippet for blog post code blocks
+* _Paginated blog_ using [_jekyll-paginate-v2_](https://github.com/sverrirs/jekyll-paginate-v2) plugin
 
 ## Contributions
+
 We happy to consider any contributions that you may have whether bugfixes/features. Please submit a pull request with your changes and we will take a look.
