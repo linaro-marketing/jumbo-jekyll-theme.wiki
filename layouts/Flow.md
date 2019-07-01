@@ -346,3 +346,5 @@ sections:
 ```
 
 #### Featured block with slider
+
+This format for a feature block uses the slider Jekyll include so see the [section on using the slider](#slider) for more details.
