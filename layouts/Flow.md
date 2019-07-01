@@ -268,8 +268,81 @@ The `feature_block` section adds unique content section divided into 7 (image or
 ![feature_block_container](https://user-images.githubusercontent.com/4564433/60332425-b1dd8000-998e-11e9-9ee0-a7f57796a732.png)
 ![feature_block_full_width](https://user-images.githubusercontent.com/4564433/60332426-b1dd8000-998e-11e9-8ebb-b00e597f4244.png)
 
+Below is a commented example of the feature_block section of your flow page _frontmatter_.
 
 ```yaml
-
-
+sections:
+    - format: feature_block
+      # Optional - specify a style to applied to the surround bootstrap column.
+      style: text-center text-white
+      # Feature Block content
+      content:
+        # Feature block side_content i.e video, image or slider etc
+        side_content:
+            # Optional - Position of your featured content - defaults to left.
+            position: left
+            # Specify the format of your featured content
+            # type: image
+            # content: /assets/image/path-to-image.jpg
+            type: slider
+            # Slider Content
+            content:
+                # Toggle the lightbox on slider images
+                lightbox_enabled: true
+                # Number of seconds per slide
+                seconds_per_slide: 5
+                # Navigation buttons toggle
+                nav: true
+                # Slider Dots toggle
+                dots: false
+                # Responsive Item settings
+                xs_items: 1
+                sm_items: 1
+                md_items: 1
+                lg_items: 1
+                # Items for the carousel
+                items:
+                    - image: /assets/images/content/background-image1.jpg
+                      alt: Background Image
+                      title: Background Image 1
+                    - image: /assets/images/content/background-image2.png
+                      alt: Background Image
+                      title: Background Image 1
+                    - image: /assets/images/content/background-image3.jpg
+                      alt: Background Image
+                      title: Background Image 1
+                    - image: /assets/images/content/background-image1.jpg
+                      alt: Background Image
+                      title: Background Image 1
+                    - image: /assets/images/content/background-image2.png
+                      alt: Background Image
+                      title: Background Image 1
+                    - image: /assets/images/content/background-image3.jpg
+                      alt: Background Image
+                      title: Background Image 1
+                    - image: /assets/images/content/background-image1.jpg
+                      alt: Background Image
+                      title: Background Image 1
+                    - image: /assets/images/content/background-image2.png
+                      alt: Background Image
+                      title: Background Image 1
+                    - image: /assets/images/content/background-image3.jpg
+                      alt: Background Image
+                      title: Background Image 1
+            # Optional - feature_block title.
+            title: Featured Block
+            # Text for your feature block
+            # text: page_content # Makes the page.content the text for this feature_block
+            text: >
+                The standard chunk of Lorem Ipsum used since the 1500s is reproduced below for those interested. Sections 1.10.32 and 1.10.33 from "de Finibus Bonorum et Malorum" by Cicero are also reproduced in their exact original form, accompanied by English versions from the 1914 translation by H. Rackham.
+            # Optional - supply a list of buttons to display beneath your feature_block text.
+            buttons:
+                - title: Button 1
+                  url: /about/
+                  style: btn-primary
+                - title: Button 2
+                  url: /about/
+                  style: btn-primary
 ```
+
+#### Featured block with slider
