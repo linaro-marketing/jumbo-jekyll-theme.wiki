@@ -1,6 +1,6 @@
-# Jumbo Jekyll Theme
+# Jumbo Jekyll Theme (v5.6.0)
 
-This is an open source Jekyll theme built for use on the Linaro Jekyll static websites. This project aims to unify the styles and components of Linaro static websites and make it easier to replicate and deploy a new static site.#
+This is an open source Jekyll theme built for use on the Linaro Jekyll static websites. This project aims to unify the styles and components of Linaro static websites and make it easier to replicate and deploy a new static site with enterprise features and quality.
 
 ## Demo Sites
 
@@ -36,6 +36,7 @@ A few of the main features that this theme offers:
 * Open links to an external website in a new tab (javascript snippet)
 * _Copy to clipboard_ javascript snippet for blog post code blocks
 * _Paginated blog_ using [_jekyll-paginate-v2_](https://github.com/sverrirs/jekyll-paginate-v2) plugin
+* Netlify CMS support for the "flow" layout and website config files i.e settings.yml, nav.yml, footer.yml
 
 ## Contributions
 
