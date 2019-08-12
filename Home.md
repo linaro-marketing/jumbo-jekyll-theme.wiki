@@ -38,6 +38,24 @@ A few of the main features that this theme offers:
 * _Paginated blog_ using [_jekyll-paginate-v2_](https://github.com/sverrirs/jekyll-paginate-v2) plugin
 * Netlify CMS support for the "flow" layout and website config files i.e settings.yml, nav.yml, footer.yml
 
+### CSS / Fonts
+
+* [Bootstrap 3](https://getbootstrap.com/docs/3.3/) (migrating to [v4](https://getbootstrap.com/) asap)
+* [SASS](https://sass-lang.com/) based styles
+* Page specific css packages (you can specify the name of a `css-package` in the frontmatter of page)
+* [FontAwesome 4.7](https://fontawesome.com/v4.7.0/icons/) included
+* [Lato](https://fonts.google.com/specimen/Lato) Google font statically included
+
+### Javascript
+
+* [jQuery JavaScript Library](https://jquery.com/) v3.3.1
+* [clipboard.min.js](https://clipboardjs.com/)
+* [cookieconsent.js](https://github.com/osano/cookieconsent)
+* [boostrap-multiselect.js](https://github.com/davidstutz/bootstrap-multiselect) * see use in theme [here](https://www.96boards.org/products/compare/)
+* [jquery.doubleScroll.js](https://github.com/avianey/jqDoubleScroll) (for adding a horizontal scrollbar to documentation tables)
+* [lazysizes.js / ls.unveilhook.js](https://github.com/aFarkas/lazysizes) (lazyloading of image/picture elements and css background images)
+* [featherlight.js](https://noelboss.github.io/featherlight/) (ultra-lightweight lightbox)
+
 ## Contributions
 
 We happy to consider any contributions that you may have whether bugfixes/features. Please submit a pull request with your changes and we will take a look.
