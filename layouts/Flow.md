@@ -172,8 +172,9 @@ This section allows you to add content blocks to list out key features / items a
                   # Optional - background image to be used for your block
                   background_image: /assets/images/content/background-image1.jpg
                   # Optional - text for your block element.
-                  text: >
-                    See our photos from event.
+                  text_content:
+                    text: >
+                        See our photos from event.
                   # Optional - add bootstrap buttons to your block.
                   buttons:
                    # Repeat this section for each of your buttons if you have more than one.
@@ -207,9 +208,9 @@ Adds the specified text to a bootstrap column. Your text content can use markdow
 ```yaml
     sections:
         - format: text
-          style: text-center # Optional css class to applied to section
-          text_content: >
-            Some block of text to describe _something_ about such and such...
+          text_content:
+            style: text-center # Optional css class to applied to section
+            text: Some block of text to describe _something_ about such and such...
 ```
 
 ### custom_include
