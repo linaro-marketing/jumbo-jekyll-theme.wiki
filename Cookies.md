@@ -1,6 +1,6 @@
 # Google Analytics & Cookies
 
-This theme ensures your sites are GDPR compliant by giving users to option to _not_ track their site usage. The jQuery.ihavecookies.js plugin allows us to enable cookies if the user explicitly is OK with being tracked.
+This theme ensures your sites are GDPR compliant by giving users to option to _not_ track their site usage. The jQuery.ihavecookies.js plugin allows us to enable cookies if the user explicitly consents with being tracked.
 
 ## Configuration
 
@@ -19,9 +19,9 @@ google_analytics:
 
 ## Managing cookies
 
-In order to be compliant with GDPR you need to give the users the ability to remove their consent once it has been given. This theme includes a Jekyll include which will allow your users to remove cookies and their consent once it has been set.
+This theme uses a Jekyll include to allow your users to remove cookies and their consent once it has been set.
 
-When using the flow layout you can use the custom_include format to display a Jekyll include inside of a container row.
+When using the flow layout you can use the custom_include format to display the _components/cookie_manager.html_ include inside of a container row.
 
 Example:
 
