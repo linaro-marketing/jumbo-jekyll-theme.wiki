@@ -36,6 +36,7 @@ A few of the main features that this theme offers:
 * [SASS](https://sass-lang.com/) based styles
 * Page/Layout specific css bundles (you can specify the name of a `css-package` in the frontmatter of page)
 * [Lato](https://fonts.google.com/specimen/Lato) Google font statically included
+* [Fontello](http://fontello.com/) - Custom Icon fonts builder for static sites
 
 ### Javascript
 

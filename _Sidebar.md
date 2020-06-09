@@ -9,6 +9,7 @@
 - [Building the site](Building)
 - [Includes](Includes)
 - [Images](Images)
+- [Fonts](Fonts)
 - [Javascript](Javascript)
 - [CSS/SASS](CSS)
 - [Google Analytics & Cookies (GDPR)](Cookies)
