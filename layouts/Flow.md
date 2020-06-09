@@ -1,9 +1,82 @@
 # Adding Pages to your site
 
-Adding a page to your static website couldn't be simpler with the help of the flow.html Jekyll layout that this theme provides. The layout allows you to choose from multiple content rows/sections built with
-bootstrap 3. Simplifying the process of building out static pages. This keeps content pages clean from HTML and also means pages are easily edited with a Jekyll CMS such as [CloudCannon](https://cloudcannon.com)
+Adding a page to your static website couldn't be simpler with the help of the flow.html Jekyll layout that this theme provides. The layout allows you to choose from multiple content rows/sections built with bootstrap 4. Simplifying the process of building out static pages. This keeps content pages clean from HTML and also means pages are easily edited with a CMS such as NetlifyCMS.
 
-See the demo page here: [http://jumbojekyll.co.uk/flow/](http://jumbojekyll.co.uk/flow/)
+## Page Jumbotron Headers
+
+Custom page headers can be added to pages that using the `flow` layout. You can display one of either a Slider Header (using owl-carousel), a background image header, breadcrumb header or a standard jumbotron header. Complete examples of these are listed below:
+
+### Slider Header
+
+```yaml
+jumbotron:
+    class: home # Applied to the jumbotron itself
+    inner_class: dotted # Applied to the each slides container.
+    # List of the slides to display
+    slider:
+        - title: A feature-packed Jekyll theme # Title displayed as a h1 heading
+          inner-image: /assets/images/your-inner-image.png # An image to be added above the main title.
+          # Description text to be displayed on the slider
+          description: >
+            Your slides description
+          title-class: big-title # Class applied to the heading
+          image: /assets/images/test/background-image1.jpg # The background image to be used for the slider item
+          # A list of "call to action" buttons to be displayed on your slide
+          buttons:
+          - title: View on GitHub
+            url: https://github.com/linaro-marketing/jumbo-jekyll-theme
+            icon: fa fa-github
+        - title: Slide 2
+          description: ""
+          slide-style: "background-position-y: bottom;"
+          # Same as the above slider example...
+```
+
+### Background Image Header
+
+```yaml
+jumbotron:
+    class: text-center # Applied to the jumbotron itself
+    inner_class: dotted # Applied to the each slides container.
+    title: A feature-packed Jekyll theme # Title displayed as a h1 heading
+    # Description text to be displayed on the slider
+    description: >
+        Your slides description
+    image: /assets/images/test/background-image1.jpg # The background image to be used for your header.
+    buttons:
+        - title: View on Github
+          icon: icon-github
+          class: test
+          url: https://github.com
+```
+
+### Standard Header with no background image
+
+
+```yaml
+jumbotron:
+    class: text-center # Applied to the jumbotron itself
+    inner_class: dotted # Applied to the each slides container.
+    title: A feature-packed Jekyll theme # Title displayed as a h1 heading
+    # Description text to be displayed on the slider
+    description: >
+        Your slides description
+    buttons:
+        - title: View on Github
+          icon: icon-github
+          class: test
+          url: https://github.com
+```
+
+### Breadcrumb Header
+
+For a breadcrumb header simply set breadcrumb: true in your page's front matter.
+
+```yaml
+breadcrumb: true
+```
+
+
 
 ## Rows
 
@@ -75,6 +148,8 @@ Each row can contain multiple sections. These sections are described below.
 | custom_include | Takes `source` which is the filename of a jekyll include. |
 | slider | Outputs an owlCarousel based slider based on either a source _data file or an array of items in the slider. |
 | feature_block | Outputs a text/image or slider feature block. The image/slider is placed inside of a col-sm-7 bootstrap 3 column and can pe positioned either to the left or right using the push/pull utility classes.  |
+| tabs | Outputs a bootstrap 4 tab panel  |
+| collapse | Outputs a bootstrap 4 collapse panel - ideal for FAQ etc  |
 
 
 Each section is rendered inside it's own bootstrap col-xs-12 column (with the exception of the custom section as it depends on the content of your custom jekyll include). The order your sections are added to the row's **items"** array is the order they are displayed on your page. Below is a break down of each section type with an example of the frontmatter options you can utilise.
@@ -83,15 +158,14 @@ Each section is rendered inside it's own bootstrap col-xs-12 column (with the ex
 
 This section simplifies the addition of a title in your content row. Provide a size, text content and an optional css class (css classes are applied to the bootstrap column).
 
-*text*: The text content of your title
-*size*: corresponds to a heading html element i.e h1, h2, h3, h4, h5, h6 etc
-
 ```yaml
       sections:
         - format: title
+          style: text-center # class to be applied to the surrounding column
           title_content:
-            size: h2
-            text: Custom Include Section
+            style: display-3 # class to be applied to the heading tag
+            size: h2 # Size of the heading e.g h1, h2, h3, h4, h5
+            text: Your Centered Heading
 ```
 
 ### members
@@ -208,8 +282,8 @@ Adds the specified text to a bootstrap column. Your text content can use markdow
 ```yaml
     sections:
         - format: text
+          style: text-center # Optional css class to applied to section
           text_content:
-            style: text-center # Optional css class to applied to section
             text: Some block of text to describe _something_ about such and such...
 ```
 
@@ -339,8 +413,75 @@ sections:
             - title: Button 2
               url: /about/
               style: btn-primary
-    ```
+```
 
-#### Featured block with slider
+### tabs
 
-This format for a feature block uses the slider Jekyll include so see the [section on using the slider](#slider) for more details.
+```yaml
+      sections:
+        - format: tabs
+          style: #
+          tabs:
+            - title: Test
+              content: |
+                Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.
+
+                > Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis > nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore > eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.
+
+                Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.
+
+                - Test
+                - Test
+                - Test
+
+                This is some more [content](/).
+            - title: Test 2
+              content: |
+                This is some test tab content. 2
+
+                - Test
+
+                - Test
+
+                - Test
+
+                This is some more [content](/).
+            - title: Test 3
+              content: |
+                This is some test tab content. 3
+
+                - Test
+                - Test
+                - Test
+
+                This is some more [content](/). 3
+
+```
+
+### collapse
+
+```yaml
+      sections:
+        - format: collapse
+          style: #
+          panels:
+            - title: Test Panel Title
+              content: |
+                ## Test Panel Content
+
+                Some other text
+
+                - Bullet 1
+                - Bullet 2
+                - Bullet 3
+            - title: Test Panel Title 2
+              content: |
+                ## Test Panel Content 2
+
+                Some other text
+
+                - Bullet 1
+                - Bullet 2
+                - Bullet 3
+
+```
